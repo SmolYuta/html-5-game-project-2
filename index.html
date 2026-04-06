@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Memory Match</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- START MODAL -->
+    <div id="start-modal" class="modal-content show">
+        <h2>🧠 Welcome to Memory Match! 👁️</h2>
+        <p>Find as many matching pairs as you can in 60 seconds.</p>
+        <p>Good luck!</p>
+        <p>
+            High Score: 
+            <span id="high-score-start">0</span>
+        </p>
+        <button id="start-game-btn">Start Game</button>
+    </div>
+
+    <!-- END GAME MODAL -->
+    <div id="end-modal" class="modal-content">
+        <h2>⏱️ Time's Up!</h2>
+
+        <p>
+            You have found <span id="final-score">0</span> pairs!
+        </p>
+
+        <p>
+            High Score: <span id="high-score-end">0</span>
+        </p>
+
+        <button id="play-again-btn">Play Again</button>
+    </div>
+
+    <h1>Memory Match</h1>
+
+    <!-- Stats -->
+    <div class="stats">
+        Pairs Found: <span id="score-count">0</span>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        Time Left: <span id="time-left">60</span>s
+    </div>
+
+    <!-- Game Board -->
+    <div class="game-board-border">
+        <div class="game-board">
+            <!-- cards -->
+        </div>
+    </div>
+
+    <!-- Restart -->
+    <div class="controls">
+        <button id="restart-btn">Restart</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
